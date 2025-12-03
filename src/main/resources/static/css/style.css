@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+header {
+    background: #1a1a2e;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+main {
+    padding: 30px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input,
+select,
+button,
+textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: #0b5ed7;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    flex: 1;
+    background: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #1a1a2e;
+    color: white;
+}
+
+.status-applied {
+    background: #ffc107;
+    color: black;
+}
+
+.status-interview {
+    background: #0d6efd;
+    color: white;
+}
+
+.status-offer {
+    background: #198754;
+    color: white;
+}
+
+.status-rejected {
+    background: #dc3545;
+    color: white;
+}
+
+.status-applied,
+.status-interview,
+.status-offer,
+.status-rejected {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+.actions button {
+    margin: 0 4px;
+    padding: 8px 12px;
+    font-size: 0.9em;
+}
